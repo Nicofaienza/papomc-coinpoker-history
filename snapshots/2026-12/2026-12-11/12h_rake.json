@@ -1,0 +1,1557 @@
+{
+  "snap_date": "2026-12-11",
+  "period": "December 2026",
+  "type": "rake",
+  "taken_at": "2026-12-11T12:04:12Z",
+  "slot_label": "12h UTC",
+  "players": [
+    {
+      "position": 1,
+      "name": "Shankaram",
+      "value": 2734.74,
+      "prize": "$890"
+    },
+    {
+      "position": 2,
+      "name": "raguezz",
+      "value": 924.02,
+      "prize": "$600"
+    },
+    {
+      "position": 3,
+      "name": "vigilant6312975",
+      "value": 575.28,
+      "prize": "$450"
+    },
+    {
+      "position": 4,
+      "name": "LaiaGoRo",
+      "value": 508.66,
+      "prize": "$320"
+    },
+    {
+      "position": 5,
+      "name": "Elrey222",
+      "value": 489.36,
+      "prize": "$260"
+    },
+    {
+      "position": 6,
+      "name": "hearty283881128",
+      "value": 436.66,
+      "prize": "$220"
+    },
+    {
+      "position": 7,
+      "name": "RezaMalenaReza",
+      "value": 349.9,
+      "prize": "$190"
+    },
+    {
+      "position": 8,
+      "name": "bennyak",
+      "value": 262.51,
+      "prize": "$170"
+    },
+    {
+      "position": 9,
+      "name": "SatoshiJoker7",
+      "value": 221.73,
+      "prize": "$155"
+    },
+    {
+      "position": 10,
+      "name": "MrRaise",
+      "value": 211.16,
+      "prize": "$145"
+    },
+    {
+      "position": 11,
+      "name": "vengeful7301818",
+      "value": 210.16,
+      "prize": "$135"
+    },
+    {
+      "position": 12,
+      "name": "Fraches",
+      "value": 185.07,
+      "prize": "$125"
+    },
+    {
+      "position": 13,
+      "name": "superficial0999",
+      "value": 183.68,
+      "prize": "$120"
+    },
+    {
+      "position": 14,
+      "name": "pagoyllevo",
+      "value": 165.3,
+      "prize": "$115"
+    },
+    {
+      "position": 15,
+      "name": "proud2465717979",
+      "value": 162.27,
+      "prize": "$105"
+    },
+    {
+      "position": 16,
+      "name": "focardo",
+      "value": 160.88,
+      "prize": null
+    },
+    {
+      "position": 17,
+      "name": "starry145713989",
+      "value": 153.52,
+      "prize": null
+    },
+    {
+      "position": 18,
+      "name": "PocketG",
+      "value": 145.44,
+      "prize": null
+    },
+    {
+      "position": 19,
+      "name": "ZZNTR",
+      "value": 144.03,
+      "prize": null
+    },
+    {
+      "position": 20,
+      "name": "AdrianGonzalez",
+      "value": 134.25,
+      "prize": null
+    },
+    {
+      "position": 21,
+      "name": "stylish84028418",
+      "value": 120.25,
+      "prize": null
+    },
+    {
+      "position": 22,
+      "name": "barren619874364",
+      "value": 117.63,
+      "prize": null
+    },
+    {
+      "position": 23,
+      "name": "Danelmo1",
+      "value": 103.98,
+      "prize": null
+    },
+    {
+      "position": 24,
+      "name": "far638990079321",
+      "value": 99.85,
+      "prize": null
+    },
+    {
+      "position": 25,
+      "name": "personal7619326",
+      "value": 90.29,
+      "prize": null
+    },
+    {
+      "position": 26,
+      "name": "required4285239",
+      "value": 90.28,
+      "prize": null
+    },
+    {
+      "position": 27,
+      "name": "adorable2157936",
+      "value": 86.36,
+      "prize": null
+    },
+    {
+      "position": 28,
+      "name": "gleaming4806916",
+      "value": 85.19,
+      "prize": null
+    },
+    {
+      "position": 29,
+      "name": "LucStare",
+      "value": 81.05,
+      "prize": null
+    },
+    {
+      "position": 30,
+      "name": "elaborate400972",
+      "value": 70.49,
+      "prize": null
+    },
+    {
+      "position": 31,
+      "name": "TheEyesChico",
+      "value": 59.83,
+      "prize": null
+    },
+    {
+      "position": 32,
+      "name": "other8483937146",
+      "value": 57.51,
+      "prize": null
+    },
+    {
+      "position": 33,
+      "name": "fresh3566766629",
+      "value": 57.2,
+      "prize": null
+    },
+    {
+      "position": 34,
+      "name": "RickoH",
+      "value": 51.36,
+      "prize": null
+    },
+    {
+      "position": 35,
+      "name": "Manteca22",
+      "value": 48.89,
+      "prize": null
+    },
+    {
+      "position": 36,
+      "name": "Manucho1987",
+      "value": 46.02,
+      "prize": null
+    },
+    {
+      "position": 37,
+      "name": "estebanss",
+      "value": 42.65,
+      "prize": null
+    },
+    {
+      "position": 38,
+      "name": "GGOLDPI",
+      "value": 42.58,
+      "prize": null
+    },
+    {
+      "position": 39,
+      "name": "brown7251002049",
+      "value": 42.44,
+      "prize": null
+    },
+    {
+      "position": 40,
+      "name": "JayJayVentura",
+      "value": 42.0,
+      "prize": null
+    },
+    {
+      "position": 41,
+      "name": "limping19281729",
+      "value": 40.81,
+      "prize": null
+    },
+    {
+      "position": 42,
+      "name": "deserre",
+      "value": 40.08,
+      "prize": null
+    },
+    {
+      "position": 43,
+      "name": "RodriSZ",
+      "value": 36.84,
+      "prize": null
+    },
+    {
+      "position": 44,
+      "name": "Isohunt",
+      "value": 36.54,
+      "prize": null
+    },
+    {
+      "position": 45,
+      "name": "funny2145531234",
+      "value": 36.49,
+      "prize": null
+    },
+    {
+      "position": 46,
+      "name": "Lochin",
+      "value": 35.17,
+      "prize": null
+    },
+    {
+      "position": 47,
+      "name": "left66065300640",
+      "value": 33.03,
+      "prize": null
+    },
+    {
+      "position": 48,
+      "name": "pato1337",
+      "value": 32.34,
+      "prize": null
+    },
+    {
+      "position": 49,
+      "name": "rageraising",
+      "value": 32.29,
+      "prize": null
+    },
+    {
+      "position": 50,
+      "name": "fast14612296171",
+      "value": 31.21,
+      "prize": null
+    },
+    {
+      "position": 51,
+      "name": "faint4983802266",
+      "value": 30.45,
+      "prize": null
+    },
+    {
+      "position": 52,
+      "name": "TatoElMiedoso",
+      "value": 29.31,
+      "prize": null
+    },
+    {
+      "position": 53,
+      "name": "sour41562946805",
+      "value": 28.81,
+      "prize": null
+    },
+    {
+      "position": 54,
+      "name": "impish068378257",
+      "value": 28.67,
+      "prize": null
+    },
+    {
+      "position": 55,
+      "name": "dAKface",
+      "value": 26.52,
+      "prize": null
+    },
+    {
+      "position": 56,
+      "name": "shrill314667808",
+      "value": 25.72,
+      "prize": null
+    },
+    {
+      "position": 57,
+      "name": "Elreydelcasino",
+      "value": 25.21,
+      "prize": null
+    },
+    {
+      "position": 58,
+      "name": "definitive36351",
+      "value": 24.0,
+      "prize": null
+    },
+    {
+      "position": 59,
+      "name": "Bluffcacher",
+      "value": 23.81,
+      "prize": null
+    },
+    {
+      "position": 60,
+      "name": "Magic316",
+      "value": 22.5,
+      "prize": null
+    },
+    {
+      "position": 61,
+      "name": "truthful1477202",
+      "value": 22.24,
+      "prize": null
+    },
+    {
+      "position": 62,
+      "name": "FlavienPrattt",
+      "value": 22.23,
+      "prize": null
+    },
+    {
+      "position": 63,
+      "name": "Syonek",
+      "value": 21.15,
+      "prize": null
+    },
+    {
+      "position": 64,
+      "name": "DDNM00",
+      "value": 20.99,
+      "prize": null
+    },
+    {
+      "position": 65,
+      "name": "direct075989103",
+      "value": 20.73,
+      "prize": null
+    },
+    {
+      "position": 66,
+      "name": "barrionuevob",
+      "value": 19.55,
+      "prize": null
+    },
+    {
+      "position": 67,
+      "name": "square179473753",
+      "value": 19.12,
+      "prize": null
+    },
+    {
+      "position": 68,
+      "name": "tricky671889076",
+      "value": 19.05,
+      "prize": null
+    },
+    {
+      "position": 69,
+      "name": "academic1594728",
+      "value": 18.71,
+      "prize": null
+    },
+    {
+      "position": 70,
+      "name": "MattMurdock18",
+      "value": 18.59,
+      "prize": null
+    },
+    {
+      "position": 71,
+      "name": "angelic97145285",
+      "value": 18.56,
+      "prize": null
+    },
+    {
+      "position": 72,
+      "name": "elderly22362421",
+      "value": 18.54,
+      "prize": null
+    },
+    {
+      "position": 73,
+      "name": "incompatible608",
+      "value": 18.51,
+      "prize": null
+    },
+    {
+      "position": 74,
+      "name": "GGaLinier",
+      "value": 18.46,
+      "prize": null
+    },
+    {
+      "position": 75,
+      "name": "frayed871384068",
+      "value": 18.0,
+      "prize": null
+    },
+    {
+      "position": 76,
+      "name": "jrgala746",
+      "value": 17.95,
+      "prize": null
+    },
+    {
+      "position": 77,
+      "name": "NARBV",
+      "value": 17.8,
+      "prize": null
+    },
+    {
+      "position": 78,
+      "name": "SebazR10",
+      "value": 17.7,
+      "prize": null
+    },
+    {
+      "position": 79,
+      "name": "tiny00937835349",
+      "value": 17.58,
+      "prize": null
+    },
+    {
+      "position": 80,
+      "name": "wan362096032018",
+      "value": 17.2,
+      "prize": null
+    },
+    {
+      "position": 81,
+      "name": "AlacronPoker",
+      "value": 17.1,
+      "prize": null
+    },
+    {
+      "position": 82,
+      "name": "Sek3kama",
+      "value": 17.07,
+      "prize": null
+    },
+    {
+      "position": 83,
+      "name": "admired09371573",
+      "value": 16.87,
+      "prize": null
+    },
+    {
+      "position": 84,
+      "name": "shocking3383122",
+      "value": 16.5,
+      "prize": null
+    },
+    {
+      "position": 85,
+      "name": "Elcarry12",
+      "value": 16.07,
+      "prize": null
+    },
+    {
+      "position": 86,
+      "name": "JuanitoLee96",
+      "value": 15.12,
+      "prize": null
+    },
+    {
+      "position": 87,
+      "name": "brunopiscitelli",
+      "value": 15.0,
+      "prize": null
+    },
+    {
+      "position": 88,
+      "name": "leafy2720038950",
+      "value": 14.97,
+      "prize": null
+    },
+    {
+      "position": 89,
+      "name": "serpentine57532",
+      "value": 14.61,
+      "prize": null
+    },
+    {
+      "position": 90,
+      "name": "lopsided9657832",
+      "value": 14.54,
+      "prize": null
+    },
+    {
+      "position": 91,
+      "name": "last56790301634",
+      "value": 14.07,
+      "prize": null
+    },
+    {
+      "position": 92,
+      "name": "unsightly123162",
+      "value": 13.74,
+      "prize": null
+    },
+    {
+      "position": 93,
+      "name": "hefty4289733375",
+      "value": 13.0,
+      "prize": null
+    },
+    {
+      "position": 94,
+      "name": "NoMoreTiltGG",
+      "value": 12.88,
+      "prize": null
+    },
+    {
+      "position": 95,
+      "name": "junior336064673",
+      "value": 12.85,
+      "prize": null
+    },
+    {
+      "position": 96,
+      "name": "rusty4170522523",
+      "value": 12.79,
+      "prize": null
+    },
+    {
+      "position": 97,
+      "name": "rough9816951144",
+      "value": 12.35,
+      "prize": null
+    },
+    {
+      "position": 98,
+      "name": "TodoRojo",
+      "value": 12.23,
+      "prize": null
+    },
+    {
+      "position": 99,
+      "name": "pingu912",
+      "value": 12.0,
+      "prize": null
+    },
+    {
+      "position": 100,
+      "name": "Trewtor",
+      "value": 11.27,
+      "prize": null
+    },
+    {
+      "position": 101,
+      "name": "shortterm730220",
+      "value": 11.1,
+      "prize": null
+    },
+    {
+      "position": 102,
+      "name": "heartfelt909052",
+      "value": 10.98,
+      "prize": null
+    },
+    {
+      "position": 103,
+      "name": "hasty3892879262",
+      "value": 10.29,
+      "prize": null
+    },
+    {
+      "position": 104,
+      "name": "upset5251685089",
+      "value": 10.14,
+      "prize": null
+    },
+    {
+      "position": 105,
+      "name": "AdgSpMdp",
+      "value": 10.08,
+      "prize": null
+    },
+    {
+      "position": 106,
+      "name": "shocked36741765",
+      "value": 9.51,
+      "prize": null
+    },
+    {
+      "position": 107,
+      "name": "HernanMorales",
+      "value": 9.49,
+      "prize": null
+    },
+    {
+      "position": 108,
+      "name": "unnatural381510",
+      "value": 9.33,
+      "prize": null
+    },
+    {
+      "position": 109,
+      "name": "Dennisbolt",
+      "value": 9.29,
+      "prize": null
+    },
+    {
+      "position": 110,
+      "name": "annual126042278",
+      "value": 9.08,
+      "prize": null
+    },
+    {
+      "position": 111,
+      "name": "lovable82972766",
+      "value": 8.95,
+      "prize": null
+    },
+    {
+      "position": 112,
+      "name": "famous710261092",
+      "value": 8.49,
+      "prize": null
+    },
+    {
+      "position": 113,
+      "name": "ARGLEANDRO",
+      "value": 8.31,
+      "prize": null
+    },
+    {
+      "position": 114,
+      "name": "Elnovato",
+      "value": 8.25,
+      "prize": null
+    },
+    {
+      "position": 115,
+      "name": "chief5270804039",
+      "value": 7.87,
+      "prize": null
+    },
+    {
+      "position": 116,
+      "name": "UCH1HA",
+      "value": 7.77,
+      "prize": null
+    },
+    {
+      "position": 117,
+      "name": "DonVALIENTE",
+      "value": 7.61,
+      "prize": null
+    },
+    {
+      "position": 118,
+      "name": "starplatinum44",
+      "value": 7.6,
+      "prize": null
+    },
+    {
+      "position": 119,
+      "name": "PascualParisi",
+      "value": 7.54,
+      "prize": null
+    },
+    {
+      "position": 120,
+      "name": "Emin3nc3",
+      "value": 7.37,
+      "prize": null
+    },
+    {
+      "position": 121,
+      "name": "HeizseN",
+      "value": 7.04,
+      "prize": null
+    },
+    {
+      "position": 122,
+      "name": "zany63851156915",
+      "value": 7.01,
+      "prize": null
+    },
+    {
+      "position": 123,
+      "name": "identical679134",
+      "value": 6.9,
+      "prize": null
+    },
+    {
+      "position": 124,
+      "name": "LouLou970",
+      "value": 6.76,
+      "prize": null
+    },
+    {
+      "position": 125,
+      "name": "shallow13459808",
+      "value": 6.75,
+      "prize": null
+    },
+    {
+      "position": 126,
+      "name": "rockydadlani",
+      "value": 6.75,
+      "prize": null
+    },
+    {
+      "position": 127,
+      "name": "KaseO",
+      "value": 6.6,
+      "prize": null
+    },
+    {
+      "position": 128,
+      "name": "Tapo87",
+      "value": 6.54,
+      "prize": null
+    },
+    {
+      "position": 129,
+      "name": "GEOcNarg",
+      "value": 6.39,
+      "prize": null
+    },
+    {
+      "position": 130,
+      "name": "striped34105641",
+      "value": 6.33,
+      "prize": null
+    },
+    {
+      "position": 131,
+      "name": "fitting73353300",
+      "value": 6.28,
+      "prize": null
+    },
+    {
+      "position": 132,
+      "name": "DiAAblo",
+      "value": 6.24,
+      "prize": null
+    },
+    {
+      "position": 133,
+      "name": "oily73225069594",
+      "value": 5.99,
+      "prize": null
+    },
+    {
+      "position": 134,
+      "name": "sorrowful067317",
+      "value": 5.77,
+      "prize": null
+    },
+    {
+      "position": 135,
+      "name": "babyuzi",
+      "value": 5.77,
+      "prize": null
+    },
+    {
+      "position": 136,
+      "name": "JAF912",
+      "value": 5.51,
+      "prize": null
+    },
+    {
+      "position": 137,
+      "name": "slow49071762969",
+      "value": 5.26,
+      "prize": null
+    },
+    {
+      "position": 138,
+      "name": "vain23594979239",
+      "value": 5.2,
+      "prize": null
+    },
+    {
+      "position": 139,
+      "name": "ViLu1922",
+      "value": 5.19,
+      "prize": null
+    },
+    {
+      "position": 140,
+      "name": "uncommon6630740",
+      "value": 5.0,
+      "prize": null
+    },
+    {
+      "position": 141,
+      "name": "calm99852966337",
+      "value": 4.76,
+      "prize": null
+    },
+    {
+      "position": 142,
+      "name": "HoRuS728",
+      "value": 4.66,
+      "prize": null
+    },
+    {
+      "position": 143,
+      "name": "complex92855712",
+      "value": 4.62,
+      "prize": null
+    },
+    {
+      "position": 144,
+      "name": "violent74111878",
+      "value": 4.53,
+      "prize": null
+    },
+    {
+      "position": 145,
+      "name": "eminent33832211",
+      "value": 4.38,
+      "prize": null
+    },
+    {
+      "position": 146,
+      "name": "fuzzy7108154218",
+      "value": 4.3,
+      "prize": null
+    },
+    {
+      "position": 147,
+      "name": "cooked912531225",
+      "value": 4.28,
+      "prize": null
+    },
+    {
+      "position": 148,
+      "name": "Zurdo13Chaca",
+      "value": 4.27,
+      "prize": null
+    },
+    {
+      "position": 149,
+      "name": "Kratosfra",
+      "value": 4.23,
+      "prize": null
+    },
+    {
+      "position": 150,
+      "name": "weighty11198614",
+      "value": 4.22,
+      "prize": null
+    },
+    {
+      "position": 151,
+      "name": "sniveling425647",
+      "value": 4.18,
+      "prize": null
+    },
+    {
+      "position": 152,
+      "name": "ksk0ma",
+      "value": 4.07,
+      "prize": null
+    },
+    {
+      "position": 153,
+      "name": "conventional601",
+      "value": 3.98,
+      "prize": null
+    },
+    {
+      "position": 154,
+      "name": "serene829450021",
+      "value": 3.89,
+      "prize": null
+    },
+    {
+      "position": 155,
+      "name": "Camo10",
+      "value": 3.8,
+      "prize": null
+    },
+    {
+      "position": 156,
+      "name": "conscious080200",
+      "value": 3.79,
+      "prize": null
+    },
+    {
+      "position": 157,
+      "name": "nimble103888322",
+      "value": 3.77,
+      "prize": null
+    },
+    {
+      "position": 158,
+      "name": "GianfrancPok",
+      "value": 3.74,
+      "prize": null
+    },
+    {
+      "position": 159,
+      "name": "imaginary117325",
+      "value": 3.58,
+      "prize": null
+    },
+    {
+      "position": 160,
+      "name": "Santiago2424",
+      "value": 3.51,
+      "prize": null
+    },
+    {
+      "position": 161,
+      "name": "GreyGrey",
+      "value": 3.27,
+      "prize": null
+    },
+    {
+      "position": 162,
+      "name": "leafy4498489595",
+      "value": 3.27,
+      "prize": null
+    },
+    {
+      "position": 163,
+      "name": "vast52633168653",
+      "value": 3.24,
+      "prize": null
+    },
+    {
+      "position": 164,
+      "name": "russon12",
+      "value": 3.21,
+      "prize": null
+    },
+    {
+      "position": 165,
+      "name": "MauroG271292",
+      "value": 3.1,
+      "prize": null
+    },
+    {
+      "position": 166,
+      "name": "PulitzerPoker",
+      "value": 3.0,
+      "prize": null
+    },
+    {
+      "position": 167,
+      "name": "MiguelSan91",
+      "value": 3.0,
+      "prize": null
+    },
+    {
+      "position": 168,
+      "name": "subtle118934369",
+      "value": 2.79,
+      "prize": null
+    },
+    {
+      "position": 169,
+      "name": "SebastianAvila",
+      "value": 2.71,
+      "prize": null
+    },
+    {
+      "position": 170,
+      "name": "hot465731063240",
+      "value": 2.7,
+      "prize": null
+    },
+    {
+      "position": 171,
+      "name": "mellow866142450",
+      "value": 2.6,
+      "prize": null
+    },
+    {
+      "position": 172,
+      "name": "PerroTimon",
+      "value": 2.54,
+      "prize": null
+    },
+    {
+      "position": 173,
+      "name": "enchanting36117",
+      "value": 2.49,
+      "prize": null
+    },
+    {
+      "position": 174,
+      "name": "Skill1",
+      "value": 2.42,
+      "prize": null
+    },
+    {
+      "position": 175,
+      "name": "dreary091331958",
+      "value": 2.39,
+      "prize": null
+    },
+    {
+      "position": 176,
+      "name": "loving246664799",
+      "value": 2.27,
+      "prize": null
+    },
+    {
+      "position": 177,
+      "name": "JonathanLujan",
+      "value": 2.06,
+      "prize": null
+    },
+    {
+      "position": 178,
+      "name": "Wrosmy",
+      "value": 2.0,
+      "prize": null
+    },
+    {
+      "position": 179,
+      "name": "SebAsdepicas",
+      "value": 1.91,
+      "prize": null
+    },
+    {
+      "position": 180,
+      "name": "monquita",
+      "value": 1.78,
+      "prize": null
+    },
+    {
+      "position": 181,
+      "name": "xkalchas",
+      "value": 1.72,
+      "prize": null
+    },
+    {
+      "position": 182,
+      "name": "pristine4871055",
+      "value": 1.7,
+      "prize": null
+    },
+    {
+      "position": 183,
+      "name": "AnkhHealer",
+      "value": 1.6,
+      "prize": null
+    },
+    {
+      "position": 184,
+      "name": "mean34425174580",
+      "value": 1.6,
+      "prize": null
+    },
+    {
+      "position": 185,
+      "name": "HappyEVMachine",
+      "value": 1.5,
+      "prize": null
+    },
+    {
+      "position": 186,
+      "name": "Juwel",
+      "value": 1.48,
+      "prize": null
+    },
+    {
+      "position": 187,
+      "name": "ghione",
+      "value": 1.44,
+      "prize": null
+    },
+    {
+      "position": 188,
+      "name": "worthy725186780",
+      "value": 1.42,
+      "prize": null
+    },
+    {
+      "position": 189,
+      "name": "glistening88018",
+      "value": 1.38,
+      "prize": null
+    },
+    {
+      "position": 190,
+      "name": "simplistic04910",
+      "value": 1.37,
+      "prize": null
+    },
+    {
+      "position": 191,
+      "name": "Morketchup",
+      "value": 1.36,
+      "prize": null
+    },
+    {
+      "position": 192,
+      "name": "Bottis",
+      "value": 1.36,
+      "prize": null
+    },
+    {
+      "position": 193,
+      "name": "Torredechas",
+      "value": 1.33,
+      "prize": null
+    },
+    {
+      "position": 194,
+      "name": "neglected616540",
+      "value": 1.3,
+      "prize": null
+    },
+    {
+      "position": 195,
+      "name": "FifthBeatle",
+      "value": 1.19,
+      "prize": null
+    },
+    {
+      "position": 196,
+      "name": "obese7408964459",
+      "value": 1.18,
+      "prize": null
+    },
+    {
+      "position": 197,
+      "name": "unruly643838642",
+      "value": 1.17,
+      "prize": null
+    },
+    {
+      "position": 198,
+      "name": "artistic5050759",
+      "value": 1.14,
+      "prize": null
+    },
+    {
+      "position": 199,
+      "name": "Idea11",
+      "value": 1.13,
+      "prize": null
+    },
+    {
+      "position": 200,
+      "name": "MariaEmilia",
+      "value": 1.11,
+      "prize": null
+    },
+    {
+      "position": 201,
+      "name": "lovable32677810",
+      "value": 1.09,
+      "prize": null
+    },
+    {
+      "position": 202,
+      "name": "obedient1978814",
+      "value": 1.09,
+      "prize": null
+    },
+    {
+      "position": 203,
+      "name": "joyful259048606",
+      "value": 1.01,
+      "prize": null
+    },
+    {
+      "position": 204,
+      "name": "Elurraco",
+      "value": 1.0,
+      "prize": null
+    },
+    {
+      "position": 205,
+      "name": "DOFLAMING0",
+      "value": 1.0,
+      "prize": null
+    },
+    {
+      "position": 206,
+      "name": "worthy803976648",
+      "value": 0.98,
+      "prize": null
+    },
+    {
+      "position": 207,
+      "name": "Daruma17",
+      "value": 0.97,
+      "prize": null
+    },
+    {
+      "position": 208,
+      "name": "fond73981424636",
+      "value": 0.96,
+      "prize": null
+    },
+    {
+      "position": 209,
+      "name": "specific4483464",
+      "value": 0.95,
+      "prize": null
+    },
+    {
+      "position": 210,
+      "name": "advanced2969934",
+      "value": 0.9,
+      "prize": null
+    },
+    {
+      "position": 211,
+      "name": "AJEA0301",
+      "value": 0.9,
+      "prize": null
+    },
+    {
+      "position": 212,
+      "name": "MegAllin",
+      "value": 0.82,
+      "prize": null
+    },
+    {
+      "position": 213,
+      "name": "jagged048231910",
+      "value": 0.7,
+      "prize": null
+    },
+    {
+      "position": 214,
+      "name": "disastrous03362",
+      "value": 0.66,
+      "prize": null
+    },
+    {
+      "position": 215,
+      "name": "tinted813278084",
+      "value": 0.65,
+      "prize": null
+    },
+    {
+      "position": 216,
+      "name": "BeCastagna",
+      "value": 0.64,
+      "prize": null
+    },
+    {
+      "position": 217,
+      "name": "JoseMaRC",
+      "value": 0.6,
+      "prize": null
+    },
+    {
+      "position": 218,
+      "name": "Meccc",
+      "value": 0.53,
+      "prize": null
+    },
+    {
+      "position": 219,
+      "name": "Roosterpm",
+      "value": 0.53,
+      "prize": null
+    },
+    {
+      "position": 220,
+      "name": "Sebiche27",
+      "value": 0.51,
+      "prize": null
+    },
+    {
+      "position": 221,
+      "name": "crushing4671422",
+      "value": 0.5,
+      "prize": null
+    },
+    {
+      "position": 222,
+      "name": "happygolucky626",
+      "value": 0.49,
+      "prize": null
+    },
+    {
+      "position": 223,
+      "name": "pulgasanyo",
+      "value": 0.45,
+      "prize": null
+    },
+    {
+      "position": 224,
+      "name": "impossible09503",
+      "value": 0.45,
+      "prize": null
+    },
+    {
+      "position": 225,
+      "name": "SlleweN",
+      "value": 0.41,
+      "prize": null
+    },
+    {
+      "position": 226,
+      "name": "imperfect169488",
+      "value": 0.4,
+      "prize": null
+    },
+    {
+      "position": 227,
+      "name": "ameliafeli",
+      "value": 0.39,
+      "prize": null
+    },
+    {
+      "position": 228,
+      "name": "worse5106790517",
+      "value": 0.37,
+      "prize": null
+    },
+    {
+      "position": 229,
+      "name": "happygolucky912",
+      "value": 0.36,
+      "prize": null
+    },
+    {
+      "position": 230,
+      "name": "disguised960448",
+      "value": 0.36,
+      "prize": null
+    },
+    {
+      "position": 231,
+      "name": "favorable197237",
+      "value": 0.32,
+      "prize": null
+    },
+    {
+      "position": 232,
+      "name": "Cainz",
+      "value": 0.3,
+      "prize": null
+    },
+    {
+      "position": 233,
+      "name": "Ashes2gold",
+      "value": 0.3,
+      "prize": null
+    },
+    {
+      "position": 234,
+      "name": "positive9081175",
+      "value": 0.27,
+      "prize": null
+    },
+    {
+      "position": 235,
+      "name": "pessimistic7616",
+      "value": 0.27,
+      "prize": null
+    },
+    {
+      "position": 236,
+      "name": "clueless5755219",
+      "value": 0.27,
+      "prize": null
+    },
+    {
+      "position": 237,
+      "name": "unsightly564237",
+      "value": 0.27,
+      "prize": null
+    },
+    {
+      "position": 238,
+      "name": "mushy1451910212",
+      "value": 0.26,
+      "prize": null
+    },
+    {
+      "position": 239,
+      "name": "Tokensecu",
+      "value": 0.25,
+      "prize": null
+    },
+    {
+      "position": 240,
+      "name": "TioBigotes",
+      "value": 0.2,
+      "prize": null
+    },
+    {
+      "position": 241,
+      "name": "Gamaperss",
+      "value": 0.2,
+      "prize": null
+    },
+    {
+      "position": 242,
+      "name": "Toritoo1397",
+      "value": 0.16,
+      "prize": null
+    },
+    {
+      "position": 243,
+      "name": "Bozzex",
+      "value": 0.14,
+      "prize": null
+    },
+    {
+      "position": 244,
+      "name": "GERARDOASCUA",
+      "value": 0.14,
+      "prize": null
+    },
+    {
+      "position": 245,
+      "name": "bold58156293347",
+      "value": 0.12,
+      "prize": null
+    },
+    {
+      "position": 246,
+      "name": "SocratesOp",
+      "value": 0.12,
+      "prize": null
+    },
+    {
+      "position": 247,
+      "name": "CapWinters",
+      "value": 0.1,
+      "prize": null
+    },
+    {
+      "position": 248,
+      "name": "chiquitapia",
+      "value": 0.1,
+      "prize": null
+    },
+    {
+      "position": 249,
+      "name": "misguided217632",
+      "value": 0.09,
+      "prize": null
+    },
+    {
+      "position": 250,
+      "name": "BR100X100",
+      "value": 0.08,
+      "prize": null
+    },
+    {
+      "position": 251,
+      "name": "gigantic2623198",
+      "value": 0.08,
+      "prize": null
+    },
+    {
+      "position": 252,
+      "name": "TorneZ92",
+      "value": 0.08,
+      "prize": null
+    },
+    {
+      "position": 253,
+      "name": "Romanncs",
+      "value": 0.07,
+      "prize": null
+    },
+    {
+      "position": 254,
+      "name": "ClaudioFer02",
+      "value": 0.07,
+      "prize": null
+    },
+    {
+      "position": 255,
+      "name": "SoloGambleo",
+      "value": 0.07,
+      "prize": null
+    },
+    {
+      "position": 256,
+      "name": "KingAgus",
+      "value": 0.05,
+      "prize": null
+    },
+    {
+      "position": 257,
+      "name": "EdgeRunner7",
+      "value": 0.04,
+      "prize": null
+    },
+    {
+      "position": 258,
+      "name": "JuankruleZ",
+      "value": 0.03,
+      "prize": null
+    }
+  ]
+}

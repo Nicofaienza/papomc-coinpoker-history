@@ -1,0 +1,98 @@
+{
+  "period": "December 2026",
+  "period_key": "2026-12",
+  "type": "rake",
+  "archived_at": "2027-01-01T03:04:19Z",
+  "top": [
+    {
+      "position": 1,
+      "name": "Shankaram",
+      "value": 9280.51,
+      "prize": "$890"
+    },
+    {
+      "position": 2,
+      "name": "pagoyllevo",
+      "value": 1916.68,
+      "prize": "$600"
+    },
+    {
+      "position": 3,
+      "name": "fitting73353300",
+      "value": 1821.12,
+      "prize": "$450"
+    },
+    {
+      "position": 4,
+      "name": "raguezz",
+      "value": 1496.2,
+      "prize": "$320"
+    },
+    {
+      "position": 5,
+      "name": "LaiaGoRo",
+      "value": 1397.24,
+      "prize": "$260"
+    },
+    {
+      "position": 6,
+      "name": "hearty283881128",
+      "value": 1186.1,
+      "prize": "$220"
+    },
+    {
+      "position": 7,
+      "name": "vigilant6312975",
+      "value": 1125.74,
+      "prize": "$190"
+    },
+    {
+      "position": 8,
+      "name": "JIVIDELA",
+      "value": 1041.07,
+      "prize": "$170"
+    },
+    {
+      "position": 9,
+      "name": "Elrey222",
+      "value": 1030.7,
+      "prize": "$155"
+    },
+    {
+      "position": 10,
+      "name": "required4285239",
+      "value": 744.92,
+      "prize": "$145"
+    },
+    {
+      "position": 11,
+      "name": "Fraches",
+      "value": 535.21,
+      "prize": "$135"
+    },
+    {
+      "position": 12,
+      "name": "MrRaise",
+      "value": 453.54,
+      "prize": "$125"
+    },
+    {
+      "position": 13,
+      "name": "wan362096032018",
+      "value": 445.05,
+      "prize": "$120"
+    },
+    {
+      "position": 14,
+      "name": "AdrianGonzalez",
+      "value": 436.11,
+      "prize": "$115"
+    },
+    {
+      "position": 15,
+      "name": "RezaMalenaReza",
+      "value": 425.02,
+      "prize": "$105"
+    }
+  ]
+}
